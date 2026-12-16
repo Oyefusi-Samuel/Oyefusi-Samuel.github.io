@@ -50,7 +50,7 @@
       I am a PhD student in Electrical and Computer Engineering at
       <strong><a href="https://www.oakland.edu/">Oakland University</a></strong>
     advised by <strong><a href="https://jaredstrader.github.io/">Prof. Jared Strader</a></strong>.
-      My research will focus on <strong> Robot Perception</strong> , <strong>Sensor Fusion</strong>,
+      My research focuses on <strong>Robot Perception</strong>, <strong>Sensor Fusion</strong>,
       <strong>3D scene understanding</strong> , <strong>Autonomy</strong> and <strong>Human-Robot Understanding</strong>.
     </p>
     <p class="hero-bio">
@@ -84,6 +84,24 @@
   <div class="news-list">
 
     <div class="news-item reveal">
+      <span class="news-date">Dec 2026</span>
+      <span class="news-text">
+        <strong>New project</strong> — "Taxonomy as Logic": grounding a frozen Perception Encoder
+        with Logic Tensor Networks for fine-grained bird &amp; flower recognition, with a
+        live explainable demo.
+      </span>
+    </div>
+
+    <div class="news-item reveal">
+      <span class="news-date">Dec 2026</span>
+      <span class="news-text">
+        <strong>New project</strong> — "Audibot Urban Navigation": an autonomous driving stack
+        (ROS 2 + Gazebo) with Dijkstra route planning, GPS/IMU-fused localization, and
+        OpenCV stop-sign / traffic-light compliance.
+      </span>
+    </div>
+
+    <div class="news-item reveal">
       <span class="news-date">Sept 2026</span>
       <span class="news-text">
         <strong>Started PhD</strong> in Electrical &amp; Computer Engineering at
@@ -100,14 +118,19 @@
       </span>
     </div>
 
-
-    
     <div class="news-item reveal">
       <span class="news-date">July 2026</span>
       <span class="news-text">
-        <strong>AFROB</strong> State of Robotics in Africa report published 
-        <a href="https://afrob.org/report/"> </a>.
+        <strong>Contributed</strong> to the AFROB
+        <a href="https://afrob.org/report/">State of Robotics in Africa 2026</a> report.
       </span>
+    </div>
+
+    <div class="news-item reveal">
+      <span class="news-date">May 2026</span>
+      <span class="news-text">
+        <strong>Paper published</strong> — "Mortality of Distributed Understanding"
+        in <a href="#">Human Arenas</a>, Springer Nature  </span>
     </div>
 
     <div class="news-item reveal">
@@ -115,14 +138,6 @@
       <span class="news-text">
         <strong>Awarded</strong> the <a href="https://blackinrobotics.org/bir-student-conference-travel">Black in Robotics Student Conference Travel Award</a> for 2026.
       </span>
-    </div>
-
-    
-    <div class="news-item reveal">
-      <span class="news-date">May 2026</span>
-      <span class="news-text">
-        <strong>Paper published</strong> — "Mortality of Distributed Understanding"
-        in <a href="#">Human Arenas</a>, Springer Nature  </span>
     </div>
 
     <div class="news-item reveal">
@@ -137,7 +152,7 @@
         <div class="news-item reveal">
       <span class="news-date">Jan 2026</span>
       <span class="news-text">
-        <strong>Paper accepted</strong> — "The Potential of Generative AI to Improve Learning in Schools"
+        <strong>Paper published</strong> — "The Potential of Generative AI to Improve Learning in Schools"
         at the 3rd Int'l Conference on Sustainability: Developments &amp; Innovations,
         <a href="#">Springer Nature</a>.
       </span>
@@ -258,6 +273,41 @@
       </div>
     </div>
   </div> -->
+
+  <div class="research-item reveal">
+    <div class="research-thumb">
+      <img src="images/taxonomy_thumb.jpg" alt="Taxonomy as Logic"
+           onerror="this.outerHTML='<span>🦜</span>'">
+    </div>
+    <div class="research-content">
+      <h3>Taxonomy as Logic</h3>
+      <div class="research-venue">2026</div>
+      <p>Asks whether knowledge written as logic rules can still help a strong, frozen
+      vision-language model recognize fine-grained classes like bird species and flowers.
+      Meta's Perception Encoder is kept frozen while small layers on top are trained with
+      Logic Tensor Networks, using attribute rules (e.g. "a cardinal has a red crown") and
+      a taxonomy linking each species to its genus or family. On CUB-200 Birds and Oxford
+      102 Flowers, attribute rules sharpen the model's attribute scores but leave species
+      accuracy unchanged, since the encoder already knew most of it. The grounded taxonomy
+      method — trained on a few species labels plus many cheap genus labels — ties the
+      standard baseline on benchmark tests but comes out ahead on new photos in all 12
+      settings tested, and holds up better on blurred or noisy images. A live demo
+      identifies any bird or flower photo, explains its answer, and gives a safer genus or
+      family answer when it isn't sure.</p>
+      <div class="research-links">
+        <a href="#">project page / live demo →</a>
+        <a href="#">arXiv (soon)</a>
+      </div>
+      <div class="tags">
+        <span class="tag">Logic Tensor Networks</span>
+        <span class="tag">Perception Encoder</span>
+        <span class="tag">Fine-Grained Classification</span>
+        <span class="tag">CUB-200</span>
+        <span class="tag">Oxford 102 Flowers</span>
+        <span class="tag">Taxonomy</span>
+      </div>
+    </div>
+  </div>
 
   <div class="research-item reveal">
     <div class="research-thumb">
@@ -398,7 +448,7 @@
     <div>
       <div class="pub-title">The Potential of Generative AI to Improve Learning in Schools</div>
       <div class="pub-authors"><strong>S. Oyefusi</strong>, O. Bukola, P. Onu</div>
-      <div class="pub-venue">3rd Int'l Conf. on Sustainability: Developments &amp; Innovations, Springer Nature <span class="pub-badge springer">Springer</span> <span class="pub-badge review">In Press</span></div>
+      <div class="pub-venue">3rd Int'l Conf. on Sustainability: Developments &amp; Innovations, Springer Nature, 2026 <span class="pub-badge springer">Springer</span> <span class="pub-badge pub">Published</span></div>
     </div>
   </div>
 
@@ -425,7 +475,7 @@
     <div>
       <div class="pub-title">Easy IMU (EIMU): A Cost-Effective IMU for Real-Time Orientation in ROS2 Systems</div>
       <div class="pub-authors">S. Obiagba, <strong>S. Oyefusi</strong>, P. Onu, A. Pradhan</div>
-      <div class="pub-venue">17th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT) <span class="pub-badge review">In Press</span></div>
+      <div class="pub-venue">17th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT), 2026 <span class="pub-badge pub">Published</span></div>
     </div>
   </div>
 
@@ -434,7 +484,7 @@
     <div>
       <div class="pub-title">Easy PID Motor Controller (EPMC): A Cost-Effective Closed-Loop Controller with ROS2 Support</div>
       <div class="pub-authors">S. Obiagba, <strong>S. Oyefusi</strong>, O. Martins, P. Onu, A. Pradhan</div>
-      <div class="pub-venue">17th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT) <span class="pub-badge review">In Press</span></div>
+      <div class="pub-venue">17th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT), 2026 <span class="pub-badge pub">Published</span></div>
     </div>
   </div>
 
@@ -468,6 +518,28 @@
   </div>
 
   <div class="projects-grid">
+
+    <div class="project-card reveal" data-tags="ros2 planning perception">
+      <div class="project-thumb">
+        <img src="images/audibot_thumb.jpg" alt="Audibot Urban Navigation" onerror="this.outerHTML='<span>🚗</span>'">
+        <img class="thumb-gif" src="images/audibot_demo.gif" alt="" aria-hidden="true" loading="lazy" onerror="this.style.display='none'">
+      </div>
+      <div class="project-body">
+        <h3>Audibot Urban Navigation</h3>
+        <div class="project-meta">ROS 2 · Gazebo · C++ · OpenCV · 2026</div>
+        <p>Autonomous driving stack on the Audibot platform navigating a multi-intersection
+        urban road network end to end. A C++ route planner runs Dijkstra over the
+        intersection graph and converts the shortest path into turn actions; the Urban Nav
+        Node fuses GPS/GNSS heading and IMU for localization, arbitrating between
+        lane-keeping and a pure-pursuit turn controller at intersections. A classical
+        HSV/shape-based OpenCV perception node detects stop signs and traffic lights,
+        triggering a smooth constant-deceleration stop.</p>
+        <div class="project-footer">
+          <div class="tags"><span class="tag">ROS 2</span><span class="tag">Path Planning</span><span class="tag">Perception</span></div>
+          <a href="#" class="project-link">code →</a>
+        </div>
+      </div>
+    </div>
 
     <div class="project-card reveal" data-tags="ros2">
       <div class="project-thumb">
