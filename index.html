@@ -282,18 +282,13 @@
     <div class="research-content">
       <h3>Taxonomy as Logic</h3>
       <div class="research-venue">2026</div>
-      <p>Asks whether knowledge written as logic rules can still help a strong, frozen
-      vision-language model recognize fine-grained classes like bird species and flowers.
-      Meta's Perception Encoder is kept frozen while small layers on top are trained with
-      Logic Tensor Networks, using attribute rules (e.g. "a cardinal has a red crown") and
-      a taxonomy linking each species to its genus or family. On CUB-200 Birds and Oxford
-      102 Flowers, attribute rules sharpen the model's attribute scores but leave species
-      accuracy unchanged, since the encoder already knew most of it. The grounded taxonomy
-      method — trained on a few species labels plus many cheap genus labels — ties the
-      standard baseline on benchmark tests but comes out ahead on new photos in all 12
-      settings tested, and holds up better on blurred or noisy images. A live demo
-      identifies any bird or flower photo, explains its answer, and gives a safer genus or
-      family answer when it isn't sure.</p>
+      <p>Trains small layers on top of a frozen Perception Encoder with Logic Tensor
+      Networks, teaching it attribute rules (e.g. "a cardinal has a red crown") and a
+      species-to-genus taxonomy for fine-grained bird and flower ID. The taxonomy approach
+      — trained on a few species labels plus cheap genus labels — matches the baseline on
+      standard tests and wins on all 12 out-of-distribution tests, including blur and
+      noise. A live demo classifies any bird or flower photo, explains its answer, and
+      falls back to a safer genus or family guess when unsure.</p>
       <div class="research-links">
         <a href="#">project page / live demo →</a>
         <a href="#">arXiv (soon)</a>
